@@ -1,0 +1,28 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+ <title>First jQuery Example</title>  
+<script src="c:\\JQueryProgram\\abc.js"></script>  
+ <script type="text/javascript" language="javascript">  
+ $(function() {   
+ $("p").css({"background-color":"white","color":"red"});
+$("h1").css({"background-color":"green","font-size":"1in"}); 
+$("h2").css({"background-color":"yellow","border-style":"double","border-width":"10px","border-color":"red"}); 
+$("table").css("background-color", "gray"); 
+$("body").css("background-color", "lightblue"); 
+ }
+ );  
+ </script>  
+ </head>  
+<body>  
+<p>This is first paragraph.</p>  
+<p>This is second paragraph.</p>  
+<p>This is third paragraph.</p> 
+<h1>nipstec limited</h1>
+<h2> jQuery,nipstec limited,</h2> 
+<table>
+<tr><th>Rollno </th><th>name</th></tr>
+<tr><td>R001</td><td>ram kumar</td>
+</table> 
+</body>  
+</html>  

@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+<title>The jQuery Example</title>
+<script src="https://www.tutorialspoint.com/jquery/jquery-3.6.0.js"></script>
+<script>
+   $(document).ready(function() {
+      $("div").click(function(eventObj){
+         alert('Event type is ' + eventObj.type);
+         alert('pageX : ' + eventObj.pageX);
+         alert('pageY : ' + eventObj.pageY);
+         alert('Target : ' + eventObj.target.innerHTML);
+      });
+   });
+</script>
+<style>
+   div{ margin:10px;padding:12px; border:2px solid #666; width:60px;cursor:pointer}
+</style>
+</head>
+<body>
+   <p>Click on any of the squares to see the result:</p>
+
+   <div>One</div>
+   <div>Two</div>
+   <div>Three</div>
+</body>
+</html>

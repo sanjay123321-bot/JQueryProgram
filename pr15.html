@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<input type="text" id="nameBox" placeholder="Type something">
+<button id="btn">Click</button>
+<p id="result"></p>
+
+<script>
+    $("#btn").click(function() {
+        $("#result").text("Button clicked!");
+    });
+
+    $("#nameBox").keyup(function() {
+        $("#result").text("Typed: " + $(this).val());
+    });
+
+    $("#nameBox").focus(function() {
+        $(this).css("background", "lightyellow");
+    });
+
+    $("#nameBox").blur(function() {
+        $(this).css("background", "white");
+    });
+</script>
+
+</body>
+</html>

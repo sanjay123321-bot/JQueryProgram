@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<title>The jQuery Example</title>
+<script src="c:\\JQueryProgram\\jquery.min.js"></script> 
+<script>
+   $(document).ready(function() {
+      $("div").click(function()
+	  {alert("Hello, world!");});
+	  
+       $(":button").dblclick(function()
+	   {
+         alert('Hi there!');});
+		 $("#a").mouseenter(function(){
+         alert('Cursor is in!');
+      });
+	  
+	   $("#b").mouseleave(function(){
+         alert('Curosr is out!');
+      });
+	  
+	   $("#c").mousedown(function(){
+         alert('Mouse button is down!');});
+		    $("#d").mouseup(function(){
+         alert('Mouse button is released!');
+      });
+	  
+   });
+</script>
+<style>
+   div{ margin:10px;padding:12px; border:2px solid #666; width:60px;cursor:pointer}
+</style>
+</head>
+<body>
+   <div style="background-color:gray";>Click on this to see a dialogue box.</div>
+   <input type="button" value="double click"></input><br>
+   <div id="a">One</div>
+   <div id="b">Two</div>
+   <div id="c">Three</div>
+   <div id="d">four</div>
+</body>
+</html>

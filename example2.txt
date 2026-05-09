@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<title>The jQuery Example</title>
+<script src="c:\\JQueryProgram\\jquery.min.js"></script> 
+<script>
+   $(document).ready(function() {
+      $("p").hide();
+	  jQuery("h1").hide();
+	  $("h2").css("color", "red");
+   });
+</script>
+</head>
+<body>
+   <h1>jQuery Basic Syntax</h1>
+
+   <p>This is p tag</p>
+   <p>This is another p tag</p>
+   <span>This is span tag</span>
+   <div>This is div tag</div>
+   <h1>nipstec limited</h1>
+   <h2>malviya nagar</h2>
+</body>
+</html>

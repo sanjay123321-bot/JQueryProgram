@@ -1,0 +1,39 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>jQuery Example</title>  
+    <!-- Include jQuery library from CDN -->  
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>  
+    <style>  
+        /* Style for demonstration purposes */  
+        #myParagraph {  
+            display: none;  
+            color: red;  
+        }  
+    </style>  
+</head>  
+<body>  
+  
+    <h2>Simple jQuery Example</h2>  
+      
+    <!-- Button to toggle paragraph visibility -->  
+    <button id="toggleButton">Toggle Paragraph</button>  
+  
+    <!-- Paragraph to be toggled -->  
+    <p id="myParagraph">This paragraph will be toggled using jQuery.</p>  
+  
+    <!-- jQuery script for toggling paragraph visibility  -->
+    <script>  
+        $(document).ready(function() {  
+            // jQuery function to handle button click  
+            $("#toggleButton").click(function() {  
+                // jQuery function to toggle paragraph visibility  
+                $("#myParagraph").toggle();  
+            });  
+        });  
+    </script>  
+  
+</body>  
+</html>

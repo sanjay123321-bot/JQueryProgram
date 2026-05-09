@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+   
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js">
+    </script>
+   
+    <script>
+   $(document).ready(function () {
+   $(":text").css("background-color","gray");
+$(":password").css("background-color","pink");
+$(":password").css("border","2px solid red");
+			
+			
+$(":radio").wrap("<span style='background-color:red'>");
+$(":checkbox").wrap("<span style='background-color:green'>");
+$(":reset").css("background-color","blue");
+$(":submit").css({"background-color": "red","color": "yellow"});
+$(":button").css("background-color", "lightgreen");
+ $(":file").css("background-color", "dodgerblue");
+ $(":selected").css("background-color", "blue");
+$(":selected").css("color", "white");
+
+ 
+			
+        });
+    </script>
+</head>
+   
+<body>
+    <center>
+  <h1 style="color:green;">         Registration Form  </h1>
+  <h2>jQuery :text Selector</h2>
+ <form action="">
+First Name: <input type="text" name="firstname"> <br> 
+Last Name: <input type="text" name="Lastname"> <br> 
+Password: <input type="password" name="password">   <br><br>
+<label>Gender:</label><input type="radio" name="gender"  value="male" checked> Male
+<input type="radio" name="gender"  value="Female"> FeMale
+<input type="radio" name="gender"  value="Other"> Other<br>
+<label>Qualification</label>
+<input type="checkbox" name="qua"  value="10" checked>10<sup>th</sup>
+<input type="checkbox" name="qua"  value="12">12<sup>th</sup>
+<input type="checkbox" name="qua"  value="graduaction">Graduaction
+<input type="checkbox" name="qua"  value="pg">Post Graduaction<br>
+
+
+ File:    <input type="file" name="myfile"><br>
+Select :<select> <option selected="selected">JQuery</option>    <option>Java</option>
+                    <option>C++</option>           <option>Node JS</option>
+					<option>React</option></select><br>
+
+
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+			<button type="button">  OK Button </button>
+            <br>
+        </form>
+    </center>
+</body>
+   
+</html>

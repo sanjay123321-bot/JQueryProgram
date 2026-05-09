@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Function Example</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        #box {
+            width: 300px;
+            height: 100px;
+            background-color: lightgray;
+            padding: 20px;
+            font-size: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>jQuery Function Example</h2>
+
+    <div id="box">I am a div box</div>
+    <br>
+
+    <button id="btnChange">Click Me</button>
+
+    <script>
+        // jQuery Function
+        $(document).ready(function () {
+
+            $("#btnChange").click(function () {
+                $("#box").text("You clicked the button!");
+                $("#box").css("background-color", "yellow");
+            });
+
+        });
+    </script>
+
+</body>
+</html>

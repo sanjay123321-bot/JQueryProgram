@@ -1,0 +1,21 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>  
+<script>  
+$(document).ready(function(){  
+  $("button").click(function(){  
+    $("p").detach();  
+	$("h1").detach();  
+  });  
+});  
+</script>  
+</head>  
+<body>  
+<p>Hello Guys!</p>  
+<p>This is javatpoint.com</p>  
+<h1>yhjgjkjkhkhkl</h1>
+<button>Click here to detach all p elements</button>  
+<b>hjfhjghjgjhgj</b>
+</body>  
+</html>   
